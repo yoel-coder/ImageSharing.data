@@ -1,0 +1,34 @@
+﻿@Model pictureView
+
+@if(!Model.hasAcsess)
+{
+    <div class=" alert-danger alert" role="alert">
+        @Model.message
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+
+<div class="col-md-6 offset-md-3 bg-light p-4 rounded shadow">
+    <h4>Please enter the password for this image:</h4>
+    <form method="post"action="/home/viewimage">
+        <input type="hidden" name="id" value="@Model.imageId">
+        <input type="text" class="form-control" placeholder="Password" name="password" fdprocessedid="3vsvvg">
+        <br>
+        <button class="btn btn-primary w-100" fdprocessedid="qjjw7f">Submit</button>
+        <input name="__RequestVerificationToken" type="hidden"">
+    </form>
+</div>
+}
+
+
+  @if(Model.hasAcsess)
+{
+
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <img src="/image/@Model.imagepath" style="width: 800px;">
+        <br>
+        <h3>@Model.views</h3>
+    </div>
+</div> 
+}

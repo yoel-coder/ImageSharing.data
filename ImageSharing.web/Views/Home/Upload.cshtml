@@ -1,0 +1,47 @@
+﻿@Model PrivateImageVmodel
+<body>
+    <header>
+        <nav b-wzwicsxrru="" class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div b-wzwicsxrru="" class="container">
+                <a class="navbar-brand" href="/">ImageSharePassword.Web</a>
+                <button b-wzwicsxrru="" class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span b-wzwicsxrru="" class="navbar-toggler-icon"></span>
+                </button>
+                <div b-wzwicsxrru="" class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul b-wzwicsxrru="" class="navbar-nav flex-grow-1">
+                        <li b-wzwicsxrru="" class="nav-item">
+                            <a class="nav-link text-dark" href="/">Home</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div b-wzwicsxrru="" class="container">
+        <main b-wzwicsxrru="" role="main" class="pb-3">
+
+            <div class="row">
+                <div class="col-md-8 offset-md-2 bg-light p-4 rounded shadow">
+                    <h3>
+                        Thank you for uploading your images,
+                        here's the link to share with your friends:
+                        <br><br>
+                        <a href="https://localhost:7090/home/viewimage?id=@Model.imageId">
+                            https://localhost:7090/home/viewimage?id=@Model.imageId
+                        </a>
+                        <br><br>
+
+                        Make sure to give them the password of "@Model.password"
+                    </h3>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js?v=BxFAw9RUJ1E4NycpKEjCNDeoSvr4RPHixdBq5wDnkeY"></script>
+
+
+
+</body>
