@@ -23,7 +23,7 @@ namespace ImageSharing.web.Controllers
         {
             return View();
         }
-        [HttpPost]
+      
         public IActionResult Upload(string password,IFormFile image)
         {
 
@@ -40,7 +40,7 @@ namespace ImageSharing.web.Controllers
             imageinfo.imageId= id;
             return View(imageinfo);
         }
-        [HttpPost]
+       
         public IActionResult viewimage(int id, string password)
         {
 
